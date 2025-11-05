@@ -1,0 +1,4 @@
+This is a sample text file for testing the Python script.
+It contains multiple lines of text that will be processed.
+The script will count the number of words in this file.
+This is just a simple example to demonstrate the functionality. 
